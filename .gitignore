@@ -1,0 +1,7 @@
+local/
+docs/local.md
+.claude/worktrees/
+.claude/settings.local.json
+*.keystore
+*.jks
+machine.local.json
